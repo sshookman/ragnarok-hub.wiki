@@ -1,6 +1,6 @@
 ##Main Screen
 
-After successful login to TEL the main screen is displayed as shown below.
+After successful login to The Enchiridion Library the main screen is displayed as shown below.
 
     ----------------------------------------------------------------------------------------------------
     The______  _        _______          _________ _______ _________ ______  _________ _______  _       
